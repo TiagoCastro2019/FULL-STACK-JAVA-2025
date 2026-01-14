@@ -21,7 +21,9 @@ public class MainLayout extends AppLayout {
 
         addToDrawer(new VerticalLayout(
                 new RouterLink("Contacts", ContactsView.class),
-                new RouterLink("AI Chat", AiChatView.class)
+                new RouterLink("AI Chat", AiChatView.class),
+                new RouterLink("API Tester", ApiTesterView.class),
+                new RouterLink("About Cleva", AboutView.class)
         ));
     }
 }
